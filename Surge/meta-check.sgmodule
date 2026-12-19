@@ -1,0 +1,9 @@
+#!name=Meta送中检查
+#!desc=面板检查当前出口是否被 Meta 识别为中国（送中）。参数填要测的策略组名，默认跟随规则。
+#!arguments=策略组:跟随规则
+
+[Panel]
+meta-check = title="Meta 送中检查",content="点刷新查询",icon=questionmark.circle,icon-color=#FF9500,script-name=meta-check
+
+[Script]
+meta-check = type=generic,timeout=30,argument="{{{策略组}}}",script-path=https://x908677443-ctrl.github.io/rules/Surge/scripts/meta-check.js

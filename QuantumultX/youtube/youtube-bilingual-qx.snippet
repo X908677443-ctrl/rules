@@ -1,0 +1,16 @@
+# YouTube 双语字幕（Quantumult X 复写版，由 Surge 本地模块转换）
+# 参数已写死在各脚本第一行：微软翻译、日志 OFF、出口跟随规则
+# 去广告联动已开启（脚本内含接口转换），去广告复写照常单独导入
+# 使用前：5 个 .js 放到「我的 iPhone - Quantumult X - Scripts」，
+# 本文件作为复写 snippet 导入，确认 MitM 与复写已开启
+
+hostname = www.youtube.com, m.youtube.com, tv.youtube.com, youtubei.googleapis.com, youtubei-att.googleapis.com
+
+^https?:\/\/(www|m|tv)\.youtube\.com\/youtubei\/v1\/player(\?.*)?$ url script-request-body https://x908677443-ctrl.github.io/rules/QuantumultX/youtube/scripts/player-autocc.js
+^https?:\/\/(www|m|tv)\.youtube\.com\/youtubei\/v1\/player(\?.*)?$ url script-response-body https://x908677443-ctrl.github.io/rules/QuantumultX/youtube/scripts/player-autocc.js
+^https?:\/\/youtubei(?:-att)?\.googleapis\.com\/youtubei\/v1\/(?:player|get_watch)(\?.*)?$ url script-request-body https://x908677443-ctrl.github.io/rules/QuantumultX/youtube/scripts/player-autocc.js
+^https?:\/\/youtubei(?:-att)?\.googleapis\.com\/youtubei\/v1\/(?:player|get_watch)(\?.*)?$ url script-response-body https://x908677443-ctrl.github.io/rules/QuantumultX/youtube/scripts/player-autocc.js
+^https?:\/\/(www|m)\.youtube\.com\/api\/timedtext(\?.*)?$ url script-request-header https://x908677443-ctrl.github.io/rules/QuantumultX/youtube/scripts/force-translate-request.js
+^https?:\/\/(www|m)\.youtube\.com\/api\/timedtext(?=\?)(?=.*subtype=Translate)(?=.*[?&]lang=en(?:[-_][^&]*)?(?:&|$)).*$ url script-response-body https://x908677443-ctrl.github.io/rules/QuantumultX/youtube/scripts/translate-en.js
+^https?:\/\/(www|m)\.youtube\.com\/api\/timedtext(?=\?)(?=.*subtype=Translate)(?=.*[?&]lang=(?:ja|ko)(?:[-_][^&]*)?(?:&|$)).*$ url script-response-body https://x908677443-ctrl.github.io/rules/QuantumultX/youtube/scripts/translate-cjk.js
+^https?:\/\/(www|m)\.youtube\.com\/api\/timedtext(?=\?)(?=.*subtype=Translate)(?!.*[?&]lang=(?:en|ja|ko)(?:[-_][^&]*)?(?:&|$)).*$ url script-response-body https://x908677443-ctrl.github.io/rules/QuantumultX/youtube/scripts/translate-other.js

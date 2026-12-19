@@ -1,0 +1,43 @@
+# Anthropic - Egern RULE-SET
+# Anthropic / Claude 及登录、支付等依赖域名，策略选代理
+# 规则数量：37 条
+# 更新时间：2026-12-12 19:45
+domain_set:
+  - age.yoti.com
+  - api-iam.intercom.io
+  - api.stripe.com
+  - browser-intake-us5-datadoghq.com
+  - cdn.withpersona.com
+  - challenges.cloudflare.com
+  - http-intake.logs.us5-datadoghq.com
+  - inquiry.withpersona.com
+  - js.intercomcdn.com
+  - js.stripe.com
+  - nexus-websocket-a.intercom.io
+  - o1158394.ingest.us.sentry.io
+  - r.stripe.com
+  - widget.intercom.io
+  - withpersona.com
+domain_suffix_set:
+  - ant.dev
+  - anthropic-com.ghost.io
+  - anthropic.com
+  - anthropic.team
+  - antspace.dev
+  - chatbotclaude.com
+  - clau.de
+  - claude.ai
+  - claude.app
+  - claude.com
+  - claude.dev
+  - claude.new
+  - claude.site
+  - claudeacademy.com
+  - claudemcpclient.com
+  - claudemcpcontent.com
+  - claudepages.dev
+  - claudestudio.com
+  - claudeusercontent.com
+  - hcaptcha.com
+  - modelcontextprotocol.io
+  - servd-anthropic-website.b-cdn.net
