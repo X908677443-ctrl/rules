@@ -24,8 +24,8 @@
 
 | 规则集 | Surge | Egern | Quantumult X |
 | --- | :---: | :---: | :---: |
-| **Direct**<br><sub>中国大陆直连 · 108,057 条</sub> | [**引用**](https://x908677443-ctrl.github.io/rules/Surge/Direct.list) | [**引用**](https://x908677443-ctrl.github.io/rules/Egern/Direct.yaml) | [**引用**](https://x908677443-ctrl.github.io/rules/QuantumultX/Direct.list) |
-| **ChinaIP**<br><sub>中国大陆 IP 段直连 · 7,517 条</sub> | [**引用**](https://x908677443-ctrl.github.io/rules/Surge/ChinaIP.list) | [**引用**](https://x908677443-ctrl.github.io/rules/Egern/ChinaIP.yaml) | [**引用**](https://x908677443-ctrl.github.io/rules/QuantumultX/ChinaIP.list) |
+| **Direct**<br><sub>中国大陆直连 · 107,975 条</sub> | [**引用**](https://x908677443-ctrl.github.io/rules/Surge/Direct.list) | [**引用**](https://x908677443-ctrl.github.io/rules/Egern/Direct.yaml) | [**引用**](https://x908677443-ctrl.github.io/rules/QuantumultX/Direct.list) |
+| **ChinaIP**<br><sub>中国大陆 IP 段直连 · 7,513 条</sub> | [**引用**](https://x908677443-ctrl.github.io/rules/Surge/ChinaIP.list) | [**引用**](https://x908677443-ctrl.github.io/rules/Egern/ChinaIP.yaml) | [**引用**](https://x908677443-ctrl.github.io/rules/QuantumultX/ChinaIP.list) |
 | **OpenAI**<br><sub>OpenAI / ChatGPT · 68 条</sub> | [**引用**](https://x908677443-ctrl.github.io/rules/Surge/OpenAI.list) | [**引用**](https://x908677443-ctrl.github.io/rules/Egern/OpenAI.yaml) | [**引用**](https://x908677443-ctrl.github.io/rules/QuantumultX/OpenAI.list) |
 | **Gemini**<br><sub>Google Gemini / AI Studio / NotebookLM · 71 条</sub> | [**引用**](https://x908677443-ctrl.github.io/rules/Surge/Gemini.list) | [**引用**](https://x908677443-ctrl.github.io/rules/Egern/Gemini.yaml) | [**引用**](https://x908677443-ctrl.github.io/rules/QuantumultX/Gemini.list) |
 | **Anthropic**<br><sub>Anthropic / Claude · 37 条</sub> | [**引用**](https://x908677443-ctrl.github.io/rules/Surge/Anthropic.list) | [**引用**](https://x908677443-ctrl.github.io/rules/Egern/Anthropic.yaml) | [**引用**](https://x908677443-ctrl.github.io/rules/QuantumultX/Anthropic.list) |
