@@ -1,9 +1,0 @@
-#!name=Google送中检查
-#!desc=面板检查当前出口是否被 Google 识别为中国（送中）。参数填要测的策略组或节点名，默认跟随规则。
-#!arguments=策略组:跟随规则
-
-[Panel]
-google-check = title="Google 送中检查",content="点刷新查询",icon=questionmark.circle,icon-color=#FF9500,script-name=google-check
-
-[Script]
-google-check = type=generic,timeout=30,argument="{{{策略组}}}",script-path=https://x908677443-ctrl.github.io/rules/Surge/scripts/google-check.js
