@@ -1,7 +1,7 @@
 # Gemini - Egern RULE-SET
 # Google Gemini / NotebookLM 及相关 Google 服务域名，策略选代理
-# 规则数量：71 条
-# 更新时间：2026-12-13 11:27
+# 规则数量：67 条
+# 更新时间：2026-12-26 20:13
 domain_set:
   - accounts.google.com
   - apis.google.com
@@ -47,10 +47,8 @@ domain_suffix_set:
   - gemini.google.com
   - geminicli.com
   - generativeai.google
-  - ggpht.com
   - googleapis.com
   - googleusercontent.com
-  - googlevideo.com
   - gstatic.com
   - illuminate.google.com
   - jules.google
@@ -73,5 +71,3 @@ domain_suffix_set:
   - usercontent.google.com
   - vertexaisearch.cloud.google.com
   - withgoogle.com
-  - youtube.com
-  - ytimg.com

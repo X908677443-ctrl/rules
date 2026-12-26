@@ -1,7 +1,7 @@
 # Gemini - Surge RULE-SET
 # Google Gemini / NotebookLM 及相关 Google 服务域名，策略选代理
-# 规则数量：71 条
-# 更新时间：2026-12-13 11:27
+# 规则数量：67 条
+# 更新时间：2026-12-26 20:13
 DOMAIN,accounts.google.com
 DOMAIN,apis.google.com
 DOMAIN,assistant.google.com
@@ -45,10 +45,8 @@ DOMAIN-SUFFIX,gemini.google
 DOMAIN-SUFFIX,gemini.google.com
 DOMAIN-SUFFIX,geminicli.com
 DOMAIN-SUFFIX,generativeai.google
-DOMAIN-SUFFIX,ggpht.com
 DOMAIN-SUFFIX,googleapis.com
 DOMAIN-SUFFIX,googleusercontent.com
-DOMAIN-SUFFIX,googlevideo.com
 DOMAIN-SUFFIX,gstatic.com
 DOMAIN-SUFFIX,illuminate.google.com
 DOMAIN-SUFFIX,jules.google
@@ -71,5 +69,3 @@ DOMAIN-SUFFIX,tabletop.google
 DOMAIN-SUFFIX,usercontent.google.com
 DOMAIN-SUFFIX,vertexaisearch.cloud.google.com
 DOMAIN-SUFFIX,withgoogle.com
-DOMAIN-SUFFIX,youtube.com
-DOMAIN-SUFFIX,ytimg.com

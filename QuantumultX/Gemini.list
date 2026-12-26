@@ -1,7 +1,7 @@
 # Gemini - Quantumult X filter
 # Google Gemini / NotebookLM 及相关 Google 服务域名，策略选代理
-# 规则数量：71 条
-# 更新时间：2026-12-13 11:27
+# 规则数量：67 条
+# 更新时间：2026-12-26 20:13
 host, accounts.google.com, proxy
 host, apis.google.com, proxy
 host, assistant.google.com, proxy
@@ -45,10 +45,8 @@ host-suffix, gemini.google, proxy
 host-suffix, gemini.google.com, proxy
 host-suffix, geminicli.com, proxy
 host-suffix, generativeai.google, proxy
-host-suffix, ggpht.com, proxy
 host-suffix, googleapis.com, proxy
 host-suffix, googleusercontent.com, proxy
-host-suffix, googlevideo.com, proxy
 host-suffix, gstatic.com, proxy
 host-suffix, illuminate.google.com, proxy
 host-suffix, jules.google, proxy
@@ -71,5 +69,3 @@ host-suffix, tabletop.google, proxy
 host-suffix, usercontent.google.com, proxy
 host-suffix, vertexaisearch.cloud.google.com, proxy
 host-suffix, withgoogle.com, proxy
-host-suffix, youtube.com, proxy
-host-suffix, ytimg.com, proxy
