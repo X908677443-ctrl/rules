@@ -1,0 +1,41 @@
+# Anthropic - Surge RULE-SET
+# Anthropic / Claude 及登录、支付等依赖域名，策略选代理
+# 规则数量：37 条
+# 更新时间：2026-12-12 19:45
+DOMAIN,age.yoti.com
+DOMAIN,api-iam.intercom.io
+DOMAIN,api.stripe.com
+DOMAIN,browser-intake-us5-datadoghq.com
+DOMAIN,cdn.withpersona.com
+DOMAIN,challenges.cloudflare.com
+DOMAIN,http-intake.logs.us5-datadoghq.com
+DOMAIN,inquiry.withpersona.com
+DOMAIN,js.intercomcdn.com
+DOMAIN,js.stripe.com
+DOMAIN,nexus-websocket-a.intercom.io
+DOMAIN,o1158394.ingest.us.sentry.io
+DOMAIN,r.stripe.com
+DOMAIN,widget.intercom.io
+DOMAIN,withpersona.com
+DOMAIN-SUFFIX,ant.dev
+DOMAIN-SUFFIX,anthropic-com.ghost.io
+DOMAIN-SUFFIX,anthropic.com
+DOMAIN-SUFFIX,anthropic.team
+DOMAIN-SUFFIX,antspace.dev
+DOMAIN-SUFFIX,chatbotclaude.com
+DOMAIN-SUFFIX,clau.de
+DOMAIN-SUFFIX,claude.ai
+DOMAIN-SUFFIX,claude.app
+DOMAIN-SUFFIX,claude.com
+DOMAIN-SUFFIX,claude.dev
+DOMAIN-SUFFIX,claude.new
+DOMAIN-SUFFIX,claude.site
+DOMAIN-SUFFIX,claudeacademy.com
+DOMAIN-SUFFIX,claudemcpclient.com
+DOMAIN-SUFFIX,claudemcpcontent.com
+DOMAIN-SUFFIX,claudepages.dev
+DOMAIN-SUFFIX,claudestudio.com
+DOMAIN-SUFFIX,claudeusercontent.com
+DOMAIN-SUFFIX,hcaptcha.com
+DOMAIN-SUFFIX,modelcontextprotocol.io
+DOMAIN-SUFFIX,servd-anthropic-website.b-cdn.net

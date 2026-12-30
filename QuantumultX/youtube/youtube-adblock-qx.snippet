@@ -1,0 +1,11 @@
+# YouTube 去广告（Quantumult X 复写版，由 Surge 本地模块转换）
+# 脚本存放在本仓库，由本仓库维护
+# QX 没有模块参数界面，屏蔽按钮等选项走脚本默认值
+# 使用前确认 QX 已开启 MitM 并信任证书、开启复写
+# player/get_watch 不在本文件里：那两个接口由双语字幕脚本联动去广告一起处理，避免同一份数据被改两遍
+
+hostname = *.googlevideo.com, youtubei.googleapis.com
+
+^https?:\/\/[\w-]+\.googlevideo\.com\/initplayback.+&ack.* url reject-200
+^https:\/\/youtubei\.googleapis\.com\/(youtubei\/v1\/(browse|next|search|reel\/reel_watch_sequence|guide|account\/get_setting|log_event|config))(\?(.*))?$ url script-response-body https://x908677443-ctrl.github.io/rules/QuantumultX/youtube/scripts/youtube-adblock-response.js
+^https:\/\/youtubei\.googleapis\.com\/youtubei\/v1\/log_event url script-request-body https://x908677443-ctrl.github.io/rules/QuantumultX/youtube/scripts/youtube-adblock-request.js
